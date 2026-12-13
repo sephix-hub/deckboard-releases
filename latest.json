@@ -1,7 +1,7 @@
 {
-  "notes": "Moins de sollicitations du pilote audio, plus de redéplacement en boucle des applications, nouveau mode prudent (Réglages › Son).",
-  "sha256": "39fe2166d9f7e866c2f891d87141d3ef8a1bf9bc4fc2b0a580f32f7931f64562",
-  "sig": "4a80f57e74c0662bd1103d341c96f57143d31a35290c33b5162167d661ad0ab5612ecfb5aabf626b5f1e5a4841f7e13a25f5be46251709bf6ca7e3718d3fe40e",
-  "url": "https://raw.githubusercontent.com/sephix-hub/deckboard-releases/main/v0.9.3/AudioDeck-Setup-0.9.3.exe",
-  "version": "0.9.3"
+  "notes": "Nouveau : le tableau de bord, une vue des pistes dans sa propre fenêtre, à poser sur un écran dédié ou dans un coin, qui pilote les volumes.",
+  "sha256": "cd893b05640332cb0565cfe7823c5eceb6e3989609936659042fe257a4133534",
+  "sig": "49148e5faeb95b6831aacb17318d2a2238e52d0c3eb8833f6f70b0a0a95d9de0da23cfd5f7d18d260196ec0d1d25c8242212fb2cd53a3ed0e5260405e745ad08",
+  "url": "https://raw.githubusercontent.com/sephix-hub/deckboard-releases/main/v0.9.4/AudioDeck-Setup-0.9.4.exe",
+  "version": "0.9.4"
 }

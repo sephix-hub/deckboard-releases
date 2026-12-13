@@ -10,15 +10,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.3/AudioDeck-Setup-0.9.3.exe"><b>⬇ Installer AudioDeck</b></a> (version 0.9.3)
+  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.4/AudioDeck-Setup-0.9.4.exe"><b>⬇ Installer AudioDeck</b></a> (version 0.9.4)
   &nbsp;·&nbsp;
-  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.3/AudioDeck-0.9.3-portable.zip"><b>⬇ Version portable</b></a>
+  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.4/AudioDeck-0.9.4-portable.zip"><b>⬇ Version portable</b></a>
   <br>Windows 10 / 11 (64 bits) &nbsp;·&nbsp; sans droits administrateur
 </p>
 
 <p align="center"><img src="docs/reglages.png" width="860" alt="Réglages d'AudioDeck"></p>
 
 ---
+
+## Tableau de bord
+
+<p align="center"><img src="docs/tableau-de-bord.png" width="860" alt="Tableau de bord d'AudioDeck"></p>
+
+Une vue des pistes dans sa propre fenêtre (bouton **Tableau de bord**, menu de l'icône près de l'horloge,
+ou raccourci **AudioDeck - Tableau de bord**). Elle reste ouverte quand vous fermez la fenêtre principale,
+se pose où vous voulez — petite dans un coin ou en plein écran sur un écran dédié (F11) — et pilote les
+pistes : glisser une jauge, molette de la souris, touche Muet, master, profils, musique et scènes.
 
 ## Mises à jour automatiques
 
@@ -40,11 +49,12 @@ La version portable ne s'installe pas toute seule : elle signale la nouvelle ver
 
 | Version | Nouveautés |
 | --- | --- |
-| **0.9.3** | Moins de sollicitations du pilote audio, plus de redéplacement en boucle des applications, **mode prudent** (Réglages › Son) pour les pilotes fragiles |
+| **0.9.4** | **Tableau de bord** : une vue des pistes dans sa propre fenêtre, qui pilote les volumes, à poser sur un écran dédié ou dans un coin |
+| 0.9.3 | Moins de sollicitations du pilote audio, plus de redéplacement en boucle des applications, **mode prudent** (Réglages › Son) pour les pilotes fragiles |
 | 0.9.2 | Mises à jour automatiques depuis ce dépôt : téléchargement en arrière-plan, installation au démarrage suivant |
 | 0.9.1 | Fenêtre de réglage des commandes, réglages rangés par rubriques, assistant de démarrage |
 
-> Vous avez la 0.9.1 ? Installez la 0.9.3 une fois à la main avec le lien ci-dessus :
+> Vous avez la 0.9.1 ? Installez la 0.9.4 une fois à la main avec le lien ci-dessus :
 > la 0.9.1 cherchait ses mises à jour à une ancienne adresse. Les versions suivantes arriveront toutes seules.
 
 ## Le son de votre PC coupe ou plante ?
