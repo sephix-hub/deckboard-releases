@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.4/AudioDeck-Setup-0.9.4.exe"><b>⬇ Installer AudioDeck</b></a> (version 0.9.4)
+  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.5/AudioDeck-Setup-0.9.5.exe"><b>⬇ Installer AudioDeck</b></a> (version 0.9.5)
   &nbsp;·&nbsp;
-  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.4/AudioDeck-0.9.4-portable.zip"><b>⬇ Version portable</b></a>
+  <a href="https://github.com/sephix-hub/deckboard-releases/raw/main/v0.9.5/AudioDeck-0.9.5-portable.zip"><b>⬇ Version portable</b></a>
   <br>Windows 10 / 11 (64 bits) &nbsp;·&nbsp; sans droits administrateur
 </p>
 
@@ -49,12 +49,13 @@ La version portable ne s'installe pas toute seule : elle signale la nouvelle ver
 
 | Version | Nouveautés |
 | --- | --- |
-| **0.9.4** | **Tableau de bord** : une vue des pistes dans sa propre fenêtre, qui pilote les volumes, à poser sur un écran dédié ou dans un coin |
+| **0.9.5** | « Lancer AudioDeck avec Windows » montre le vrai état (activé par l'installateur, il paraissait éteint) |
+| 0.9.4 | **Tableau de bord** : une vue des pistes dans sa propre fenêtre, qui pilote les volumes, à poser sur un écran dédié ou dans un coin |
 | 0.9.3 | Moins de sollicitations du pilote audio, plus de redéplacement en boucle des applications, **mode prudent** (Réglages › Son) pour les pilotes fragiles |
 | 0.9.2 | Mises à jour automatiques depuis ce dépôt : téléchargement en arrière-plan, installation au démarrage suivant |
 | 0.9.1 | Fenêtre de réglage des commandes, réglages rangés par rubriques, assistant de démarrage |
 
-> Vous avez la 0.9.1 ? Installez la 0.9.4 une fois à la main avec le lien ci-dessus :
+> Vous avez la 0.9.1 ? Installez la 0.9.5 une fois à la main avec le lien ci-dessus :
 > la 0.9.1 cherchait ses mises à jour à une ancienne adresse. Les versions suivantes arriveront toutes seules.
 
 ## Le son de votre PC coupe ou plante ?

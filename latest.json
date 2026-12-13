@@ -1,7 +1,7 @@
 {
-  "notes": "Nouveau : le tableau de bord, une vue des pistes dans sa propre fenêtre, à poser sur un écran dédié ou dans un coin, qui pilote les volumes.",
-  "sha256": "cd893b05640332cb0565cfe7823c5eceb6e3989609936659042fe257a4133534",
-  "sig": "49148e5faeb95b6831aacb17318d2a2238e52d0c3eb8833f6f70b0a0a95d9de0da23cfd5f7d18d260196ec0d1d25c8242212fb2cd53a3ed0e5260405e745ad08",
-  "url": "https://raw.githubusercontent.com/sephix-hub/deckboard-releases/main/v0.9.4/AudioDeck-Setup-0.9.4.exe",
-  "version": "0.9.4"
+  "notes": "Le réglage « Lancer AudioDeck avec Windows » montre maintenant le vrai état.",
+  "sha256": "adb3376426ee3b491506ad0bb0d644971cdcdbc23bace329ebce21a169f4e223",
+  "sig": "61a6f499a34ebd952d60d52c36abb02d2fd7a5600d35630b3237d469701c942c1e6dd4376b38e34e71b037715fb09fa013b0055e9f1ee6d22c24c34d990d3c09",
+  "url": "https://raw.githubusercontent.com/sephix-hub/deckboard-releases/main/v0.9.5/AudioDeck-Setup-0.9.5.exe",
+  "version": "0.9.5"
 }
